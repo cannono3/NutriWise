@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"app/page.tsx -> ./NutriWise\":{\"id\":\"app/page.tsx -> ./NutriWise\",\"files\":[\"static/chunks/_app-pages-browser_src_app_NutriWise_tsx.js\"]}}"
