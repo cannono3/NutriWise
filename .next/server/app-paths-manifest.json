@@ -1,5 +1,0 @@
-{
-  "/api/recipe/route": "app/api/recipe/route.js",
-  "/api/correct/route": "app/api/correct/route.js",
-  "/page": "app/page.js"
-}
